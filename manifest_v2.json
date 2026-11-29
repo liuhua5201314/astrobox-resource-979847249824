@@ -3,7 +3,7 @@
     "id": "979847249824",
     "restype": "watchface",
     "name": "3D后室",
-    "description": "《后室：层间迷途》是一款原生3D探索游戏，包含五层后室、解谜任务和危险实体，支持探索与生存模式。寻找线索、完成目标，逃离迷宫。\n仅适配小米手环9 NFC固件3.1.35及9 Pro固件3.1.190，不适配的请不要下载",
+    "description": "《后室：层间迷途》是一款原生3D探索游戏，包含五层后室、解谜任务和危险实体，支持探索与生存模式。寻找线索、完成目标，逃离迷宫。\n仅适配小米手环9 NFC固件3.1.35及9 Pro固件3.1.190，不适配的请不要下载\n\n更新：v1.1.2：修复部分用户在注册的时候会导致手环重启的问题",
     "preview": [
       "media/65242.png",
       "media/65243.png",
@@ -32,14 +32,14 @@
   ],
   "downloads": {
     "xmb9": {
-      "version": "1.0.22",
-      "file_name": "downloads/后室_S10_9NFC_3.1.35.bin",
-      "versionCode": 65558
+      "version": "1.0.25",
+      "file_name": "downloads/后室_S11_小米手环9NFC_3.1.35.bin",
+      "versionCode": 65561
     },
     "xmb9p": {
-      "version": "1.0.22",
-      "file_name": "downloads/后室_S10_9Pro_3.1.190.bin",
-      "versionCode": 65558
+      "version": "1.0.25",
+      "file_name": "downloads/后室_S11_小米手环9Pro_3.1.190.bin",
+      "versionCode": 65561
     }
   },
   "ext": {
